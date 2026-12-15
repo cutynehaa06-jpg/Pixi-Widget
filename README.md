@@ -25,3 +25,6 @@ OriginOS 6 controls actual grid-cell sizing and can impose OEM launcher limits. 
 
 ## Notes
 The calendar is a month grid, not an events agenda. It refreshes on date/time/time-zone changes and when the launcher requests an update. The app has no app-drawer icon by design; manage it from Android Settings → Apps.
+
+
+Build workflow: `.github/workflows/build-apk.yml`.
