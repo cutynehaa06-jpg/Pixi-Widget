@@ -1,0 +1,5 @@
+<resources>
+<string name="app_name">Pixi Widget</string>
+<string name="clock_widget_name">Pixi clock</string>
+<string name="calendar_widget_name">Pixi calendar</string>
+</resources>
