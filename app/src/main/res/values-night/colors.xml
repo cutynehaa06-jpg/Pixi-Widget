@@ -1,0 +1,8 @@
+<resources>
+<color name="widget_bg">#111318</color>
+<color name="widget_primary">#E3E6ED</color>
+<color name="widget_secondary">#B8C0CC</color>
+<color name="widget_accent">#35465F</color>
+<color name="widget_accent_text">#D3E3FD</color>
+<color name="widget_weekday">#AEB7C4</color>
+</resources>
