@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:weightSum="1" android:background="@drawable/widget_background">
+    <LinearLayout android:id="@+id/clockBlock" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="0.36" android:orientation="vertical" android:gravity="center_vertical|start"
+        android:paddingStart="20dp" android:paddingEnd="20dp">
+        <TextClock android:id="@+id/time" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:format12Hour="h:mm" android:format24Hour="HH:mm" android:textColor="@color/widget_primary"
+            android:fontFamily="sans-serif-light" android:includeFontPadding="false" android:textSize="56sp" />
+        <TextClock android:id="@+id/date" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:format12Hour="EEEE, MMM d" android:format24Hour="EEEE, MMM d" android:textColor="@color/widget_accent_text"
+            android:includeFontPadding="false" android:layout_marginTop="4dp" android:textSize="14sp" />
+    </LinearLayout>
+    <ImageView android:id="@+id/cal" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="0.64" android:padding="12dp" android:scaleType="fitCenter" />
+</LinearLayout>
