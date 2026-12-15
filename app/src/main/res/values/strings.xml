@@ -1,5 +1,9 @@
 <resources>
-<string name="app_name">Pixi Widget</string>
-<string name="clock_widget_name">Pixi clock</string>
-<string name="calendar_widget_name">Pixi calendar</string>
+    <string name="app_name">Pixi Widget</string>
+    <string name="clock_name">Pixel Clock</string>
+    <string name="calendar_name">Pixel Calendar</string>
+    <string name="combo_name">Pixel Clock + Calendar</string>
+    <string name="clock_widget_info_desc">Stacked Pixel-style clock. Resize freely.</string>
+    <string name="calendar_widget_info_desc">Month calendar. Resize freely.</string>
+    <string name="combo_widget_info_desc">Clock with month calendar. Resize freely.</string>
 </resources>
