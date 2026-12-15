@@ -1,13 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
- android:id="@+id/clock_root" android:layout_width="match_parent" android:layout_height="match_parent"
- android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="22dp"
- android:paddingEnd="22dp" android:paddingTop="12dp" android:paddingBottom="12dp"
- android:background="@drawable/widget_background">
- <TextClock android:id="@+id/clock_time" android:layout_width="wrap_content" android:layout_height="wrap_content"
-  android:format12Hour="h:mm" android:format24Hour="HH:mm" android:fontFamily="sans"
-  android:includeFontPadding="false" android:textColor="@color/widget_primary" android:textSize="48sp"
-  android:singleLine="true"/>
- <TextView android:id="@+id/clock_date" android:layout_width="wrap_content" android:layout_height="wrap_content"
-  android:layout_marginTop="5dp" android:textColor="@color/widget_secondary" android:textSize="14sp"/>
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_vertical|start"
+    android:paddingStart="20dp" android:paddingEnd="20dp" android:background="@drawable/widget_background">
+    <TextClock android:id="@+id/hour" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:format12Hour="h" android:format24Hour="HH" android:textColor="@color/widget_primary"
+        android:fontFamily="sans-serif-light" android:includeFontPadding="false" android:textSize="64sp" />
+    <TextClock android:id="@+id/minute" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:format12Hour="mm" android:format24Hour="mm" android:textColor="@color/widget_accent_text"
+        android:fontFamily="sans-serif-light" android:includeFontPadding="false" android:textSize="64sp" />
+    <TextClock android:id="@+id/date" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:format12Hour="EEE, MMM d" android:format24Hour="EEE, MMM d" android:textColor="@color/widget_secondary"
+        android:includeFontPadding="false" android:layout_marginTop="6dp" android:textSize="14sp" />
 </LinearLayout>
